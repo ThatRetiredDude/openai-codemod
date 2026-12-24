@@ -104,3 +104,6 @@ source-to-target parity.
 - [Definitions](skills/codemod/references/definitions.md): source boundaries, migration terminology, and naming.
 - [Developer guide](https://github.com/openai/openai-codemod/blob/main/DEVELOPMENT.md): package architecture, validation, and test instructions.
 - [Distribution guide](https://github.com/openai/openai-codemod/blob/main/docs/DISTRIBUTION.md): build and verify the installable ZIP.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L3 -->
